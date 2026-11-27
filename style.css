@@ -1,0 +1,309 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6fc;
+    color: #222;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #6548d9;
+}
+
+.tagline {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Introduction */
+.intro {
+    text-align: center;
+    padding: 45px 10px;
+}
+
+.tag {
+    background: #e9e3ff;
+    color: #6548d9;
+    padding: 7px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.intro h1 {
+    font-size: 38px;
+    margin: 20px 0 10px;
+    color: #20203a;
+}
+
+.intro p {
+    color: #777;
+    font-size: 16px;
+}
+
+/* Main Layout */
+.main-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.form-section,
+.output-section {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+}
+
+h2 {
+    font-size: 22px;
+    color: #252541;
+}
+
+.section-desc {
+    color: #888;
+    font-size: 14px;
+    margin: 5px 0 25px;
+}
+
+/* Input Fields */
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #6548d9;
+    box-shadow: 0 0 0 3px rgba(101,72,217,0.1);
+}
+
+textarea {
+    resize: vertical;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #aaa;
+}
+
+/* Buttons */
+.button-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 13px 20px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.generate-btn {
+    background: #6548d9;
+    color: white;
+    flex: 1;
+}
+
+.generate-btn:hover {
+    background: #5034c1;
+    transform: translateY(-2px);
+}
+
+.clear-btn {
+    background: #f1f1f5;
+    color: #555;
+}
+
+.clear-btn:hover {
+    background: #e2e2e9;
+}
+
+/* Output Section */
+.output-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.status {
+    background: #e4f8ed;
+    color: #209653;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.output-box {
+    background: #f8f7ff;
+    border: 1px dashed #c7bafc;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.output-box textarea {
+    min-height: 250px;
+    border: none;
+    background: transparent;
+    resize: vertical;
+    color: #333;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.output-box textarea:focus {
+    box-shadow: none;
+}
+
+.copy-btn {
+    width: 100%;
+    background: #252541;
+    color: white;
+}
+
+.copy-btn:hover {
+    background: #3d3d63;
+}
+
+/* Sample Prompt */
+.sample-box {
+    background: #fff9eb;
+    border: 1px solid #f4dfac;
+    padding: 18px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.sample-box h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.sample-box p {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.7;
+}
+
+.sample-btn {
+    margin-top: 12px;
+    background: #f4dfac;
+    color: #684c12;
+    padding: 9px 15px;
+}
+
+.sample-btn:hover {
+    background: #edd18b;
+}
+
+/* Message */
+.message {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #6548d9;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #888;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+
+    .intro h1 {
+        font-size: 29px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .form-section,
+    .output-section {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .intro {
+        padding: 35px 5px;
+    }
+
+    .intro h1 {
+        font-size: 25px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .button-group button {
+        width: 100%;
+    }
+}
